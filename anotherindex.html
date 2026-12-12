@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Neemias Freire | Médico-Veterinário - CRMV/CE 5585</title>
+  <meta name="description" content="Atendimento Veterinário em Domicílio, Vacinação e Consultoria Técnica em Sanidade Animal com Dr. Neemias Freire (CRMV/CE - 5585)." />
+  
+  <!-- Fontes Institucionais (Serifada clássica para títulos + Sans-serif limpa para leitura) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Ícones leves Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              950: '#091710',
+              900: '#0E2318',
+              800: '#142F21',
+              700: '#1B3D2B',
+            },
+            gold: {
+              300: '#DFC58E',
+              400: '#C5A667',
+              500: '#B29152',
+              600: '#94763E',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0E2318;
+      color: #F8FAFC;
+    }
+    .gold-border {
+      border-color: rgba(197, 166, 103, 0.28);
+    }
+    .gold-glow:hover {
+      box-shadow: 0 10px 30px -10px rgba(197, 166, 103, 0.2);
+      border-color: rgba(197, 166, 103, 0.65);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-400 selection:text-forest-950">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-forest-950/95 backdrop-blur-md border-b gold-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Identidade / Marca -->
+      <div class="flex items-center gap-3.5">
+        <div class="w-11 h-11 rounded-full border border-gold-400/60 bg-forest-800 flex items-center justify-center text-gold-400 shrink-0">
+          <i data-lucide="stethoscope" class="w-5 h-5"></i>
+        </div>
+        <div class="border-l border-gold-400/40 pl-3.5">
+          <span class="font-serif text-lg sm:text-xl font-bold tracking-wide text-white block leading-tight">
+            Dr. Neemias Freire
+          </span>
+          <span class="text-[11px] sm:text-xs tracking-[0.18em] text-gold-400 uppercase font-medium block mt-0.5">
+            Médico-Veterinário • CRMV/CE - 5585
+          </span>
+        </div>
+      </div>
+
+      <!-- Links Desktop -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#servicos" class="hover:text-gold-400 transition-colors">Serviços</a>
+        <a href="#diferenciais" class="hover:text-gold-400 transition-colors">Atendimento</a>
+        <a href="#atuacao-tecnica" class="hover:text-gold-400 transition-colors">Sanidade & Produção</a>
+      </nav>
+
+      <!-- CTA Header -->
+      <a href="https://wa.me/5585984185435?text=Ol%C3%A1%20Dr.%20Neemias!%20Gostaria%20de%20agendar%20um%20atendimento%20veterin%C3%A1rio." 
+         target="_blank" 
+         rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-gold-400 hover:bg-gold-500 text-forest-950 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-lg transition-all shadow-sm">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        <span>Agendar Consulta</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-forest-950 via-forest-900 to-forest-800 pt-14 pb-20 sm:pt-20 sm:pb-28 border-b gold-border">
+    <!-- Elemento decorativo sutil de fundo -->
+    <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(#C5A667 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-3xl">
+        <!-- Selo Superior -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-800/90 border border-gold-400/40 text-gold-300 text-xs font-medium tracking-wider uppercase mb-6">
+          <i data-lucide="shield-check" class="w-4 h-4 text-gold-400"></i>
+          <span>Saúde Animal é Qualidade de Vida</span>
+        </div>
+
+        <!-- Headline Principal -->
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.12] tracking-tight">
+          Atendimento Clínico ;
+          <span class="inline-block bg-gold-400 text-forest-950 px-3 py-1 mt-2 rounded-sm">
+            Vacinação em domicílio
+          </span>
+        </h1>
+
+        <p class="mt-6 text-lg sm:text-xl text-slate-200 font-light leading-relaxed max-w-2xl">
+          Proteção, prevenção e acompanhamento veterinário técnico no conforto da sua residência. Menos estresse para o animal e total segurança para você.
+        </p>
+
+        <div class="w-24 h-0.5 bg-gold-400 my-8"></div>
+
+        <!-- Botões de Ação -->
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="https://wa.me/5585984185435?text=Ol%C3%A1%20Dr.%20Neemias!%20Gostaria%20de%20informações%20sobre%20vacinação%20e%20atendimento%20em%20domicílio." 
+             target="_blank" 
+             rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-3 bg-gold-400 hover:bg-gold-500 text-forest-950 font-bold px-7 py-4 rounded-lg text-base transition-all shadow-lg">
+            <i data-lucide="phone-call" class="w-5 h-5"></i>
+            <span>Agendar pelo WhatsApp: (85) 98418-5435</span>
+          </a>
+
+          <a href="#servicos" 
+             class="inline-flex items-center justify-center gap-2 bg-transparent hover:bg-forest-700/50 text-white border border-gold-400/50 font-medium px-6 py-4 rounded-lg text-base transition-all">
+            <span>Conhecer Protocolos</span>
+            <i data-lucide="arrow-down" class="w-4 h-4 text-gold-400"></i>
+          </a>
+        </div>
+
+        <!-- Credenciais Rápidas -->
+        <div class="mt-10 pt-6 border-t gold-border flex flex-wrap items-center gap-x-8 gap-y-3 text-xs sm:text-sm text-slate-300">
+          <div class="flex items-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400"></i>
+            <span>Registro Ativo CRMV/CE - 5585</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400"></i>
+            <span>Atendimento em Maranguape e Região</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400"></i>
+            <span>Emissão de Atestados Sanitários</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILARES DO ATENDIMENTO (Baseado na arte) -->
+  <section id="diferenciais" class="py-20 bg-forest-900 border-b gold-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-14">
+        <span class="text-gold-400 text-xs font-semibold uppercase tracking-[0.2em]">Protocolo Clínico</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+          Cuidado profissional com rigor técnico
+        </h2>
+        <div class="w-16 h-0.5 bg-gold-400 mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <!-- Item 1 -->
+        <div class="bg-forest-800/80 border gold-border gold-glow p-7 rounded-xl transition-all flex items-start gap-5">
+          <div class="w-14 h-14 rounded-full border border-gold-400 bg-forest-900 flex items-center justify-center text-gold-400 shrink-0">
+            <i data-lucide="shield" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-white uppercase tracking-wide">Prevenção de Doenças</h3>
+            <p class="text-slate-300 mt-2 leading-relaxed text-sm sm:text-base">
+              Protocolos imunológicos completos utilizando vacinas éticas com controle rigoroso de cadeia de frio para garantir máxima proteção e longevidade.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="bg-forest-800/80 border gold-border gold-glow p-7 rounded-xl transition-all flex items-start gap-5">
+          <div class="w-14 h-14 rounded-full border border-gold-400 bg-forest-900 flex items-center justify-center text-gold-400 shrink-0">
+            <i data-lucide="home" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-white uppercase tracking-wide">Atendimento em Domicílio</h3>
+            <p class="text-slate-300 mt-2 leading-relaxed text-sm sm:text-base">
+              Avaliação clínica sem deslocamentos desnecessários, evitando exposição a ambientes perigosos e reduzindo o estresse do animal.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="bg-forest-800/80 border gold-border gold-glow p-7 rounded-xl transition-all flex items-start gap-5">
+          <div class="w-14 h-14 rounded-full border border-gold-400 bg-forest-900 flex items-center justify-center text-gold-400 shrink-0">
+            <i data-lucide="syringe" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-white uppercase tracking-wide">Vacinas Recomendadas</h3>
+            <p class="text-slate-300 mt-2 leading-relaxed text-sm sm:text-base">
+              Definição individualizada do esquema vacinal de acordo com a espécie, idade, porte, rotina e exposição epidemiológica de cada paciente.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="bg-forest-800/80 border gold-border gold-glow p-7 rounded-xl transition-all flex items-start gap-5">
+          <div class="w-14 h-14 rounded-full border border-gold-400 bg-forest-900 flex items-center justify-center text-gold-400 shrink-0">
+            <i data-lucide="calendar-check" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-white uppercase tracking-wide">Orientações Personalizadas</h3>
+            <p class="text-slate-300 mt-2 leading-relaxed text-sm sm:text-base">
+              Acompanhamento do calendário vacinal, controle parasitário, manejo nutricional e orientações preventivas contínuas para o tutor.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREAS DE ATUAÇÃO (Clínica de Pequenos + Avicultura & Produção) -->
+  <section id="servicos" class="py-20 bg-forest-950 border-b gold-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-gold-400 text-xs font-semibold uppercase tracking-[0.2em]">Especialidades &amp; Serviços</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+          Atuação Clínica e Assistência Técnica
+        </h2>
+        <div class="w-16 h-0.5 bg-gold-400 mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Card 1: Pequenos Animais -->
+        <div class="bg-forest-900 border gold-border rounded-xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-forest-800 border border-gold-400/40 flex items-center justify-center text-gold-400 mb-6">
+              <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white mb-3">Clínica &amp; Vacinação Pet</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Atendimento completo para cães e gatos no ambiente familiar, priorizando bem-estar e medicina preventiva.
+            </p>
+            <ul class="space-y-3 text-sm text-slate-200">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Vacinação Polivalente (V8/V10, Tríplice/Quádrupla Felina) e Antirrábica</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Consultas clínicas de rotina e check-up preventivo</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Vermifugação e controle estratégico de ectoparasitas</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Emissão de carteira de vacinação e atestados de saúde</span>
+              </li>
+            </ul>
+          </div>
+          <a href="https://wa.me/5585984185435?text=Ol%C3%A1%20Dr.%20Neemias!%20Gostaria%20de%20agendar%20vacinação%20ou%20consulta%20para%20meu%20pet." 
+             target="_blank" 
+             class="mt-8 inline-flex items-center justify-center w-full py-3 px-4 rounded-lg border border-gold-400 text-gold-400 hover:bg-gold-400 hover:text-forest-950 font-semibold text-sm transition-colors">
+            Solicitar Atendimento Pet
+          </a>
+        </div>
+
+        <!-- Card 2: Avicultura e Aves -->
+        <div id="atuacao-tecnica" class="bg-forest-900 border-2 border-gold-400/70 rounded-xl p-8 flex flex-col justify-between relative shadow-xl">
+          <div class="absolute -top-3 right-6 bg-gold-400 text-forest-950 text-[11px] font-bold uppercase tracking-wider px-3 py-0.5 rounded">
+            Consultoria Técnica
+          </div>
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-forest-800 border border-gold-400/40 flex items-center justify-center text-gold-400 mb-6">
+              <i data-lucide="feather" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white mb-3">Sanidade Avícola em Aves</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Emissão de GTA em aves ornamentais e exóticas, conforme as exigências aplicáveis ao deslocamento.
+            </p>
+            <ul class="space-y-3 text-sm text-slate-200">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Protocolos de biosseguridade, vazio sanitário e profilaxia</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Monitoramento de ambiência (temperatura, umidade e ventilação)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Análise de indicadores produtivos (postura, conversão e viabilidade)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Exames de sanidade e atestados sanitários para exposições ornitológicas</span>
+              </li>
+            </ul>
+          </div>
+          <a href="https://wa.me/5585984185435?text=Ol%C3%A1%20Dr.%20Neemias!%20Gostaria%20de%20falar%20sobre%20consultoria%20técnica%20e%20sanidade%20avícola." 
+             target="_blank" 
+             class="mt-8 inline-flex items-center justify-center w-full py-3 px-4 rounded-lg bg-gold-400 hover:bg-gold-500 text-forest-950 font-bold text-sm transition-colors">
+            Falar sobre Consultoria Avícola
+          </a>
+        </div>
+
+        <!-- Card 3: Assistência Rural -->
+        <div class="bg-forest-900 border gold-border rounded-xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-forest-800 border border-gold-400/40 flex items-center justify-center text-gold-400 mb-6">
+              <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white mb-3">Assistência Técnica Rural</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Suporte veterinário volante para propriedades rurais com foco em manejo sanitário e eficiência produtiva.
+            </p>
+            <ul class="space-y-3 text-sm text-slate-200">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Calendário sanitário e vacinação de rebanhos</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Orientação sobre manejo nutricional e suplementação</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Acompanhamento reprodutivo e protocolos técnicos</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Adequação às normas sanitárias e Boas Práticas Agropecuárias</span>
+              </li>
+            </ul>
+          </div>
+          <a href="https://wa.me/5585984185435?text=Ol%C3%A1%20Dr.%20Neemias!%20Gostaria%20de%20agendar%20uma%20visita%20técnica%20na%20minha%20propriedade." 
+             target="_blank" 
+             class="mt-8 inline-flex items-center justify-center w-full py-3 px-4 rounded-lg border border-gold-400 text-gold-400 hover:bg-gold-400 hover:text-forest-950 font-semibold text-sm transition-colors">
+            Agendar Visita Técnica
+          </a>
+        </div>
+        <!-- Card 4: Pediatria Veterinária -->
+        <div class="bg-forest-900 border gold-border rounded-xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-forest-800 border border-gold-400/40 flex items-center justify-center text-gold-400 mb-6">
+              <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white mb-3">Pediatria Veterinária</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Suporte veterinário volante para propriedades rurais com foco em manejo sanitário e eficiência produtiva.
+            </p>
+            <ul class="space-y-3 text-sm text-slate-200">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Calendário sanitário e vacinação de rebanhos</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Orientação sobre manejo nutricional e suplementação</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Acompanhamento reprodutivo e protocolos técnicos</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                <span>Adequação às normas sanitárias e Boas Práticas Agropecuárias</span>
+              </li>
+            </ul>
+          </div>
+          <a href="https://wa.me/5585984185435?text=Ol%C3%A1%20Dr.%20Neemias!%20Gostaria%20de%20agendar%20uma%20visita%20técnica%20na%20minha%20propriedade." 
+             target="_blank" 
+             class="mt-8 inline-flex items-center justify-center w-full py-3 px-4 rounded-lg border border-gold-400 text-gold-400 hover:bg-gold-400 hover:text-forest-950 font-semibold text-sm transition-colors">
+            Agendar Visita Técnica
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER DE CONTATO DIRETO (Estilo rodapé da arte) -->
+  <section class="py-16 bg-forest-900">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-forest-950 border-2 border-gold-400/60 rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-8 shadow-2xl">
+        <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6">
+          <div class="w-16 h-16 rounded-full border-2 border-gold-400 bg-forest-900 flex items-center justify-center text-gold-400 shrink-0">
+            <i data-lucide="message-circle" class="w-8 h-8"></i>
+          </div>
+          <div class="sm:border-l sm:border-gold-400/40 sm:pl-6">
+            <p class="text-xs sm:text-sm uppercase tracking-[0.18em] text-gold-400 font-semibold">
+              Agende o atendimento pelo WhatsApp
+            </p>
+            <a href="https://wa.me/5585984185435" target="_blank" class="font-serif text-3xl sm:text-4xl font-bold text-white hover:text-gold-300 transition-colors block mt-1">
+              (85) 98418-5435
+            </a>
+            <p class="text-xs text-slate-400 mt-2">
+              Atendimento com hora marcada • Cuidado profissional no seu lar ou propriedade
+            </p>
+          </div>
+        </div>
+
+        <a href="https://wa.me/5585984185435?text=Ol%C3%A1%20Dr.%20Neemias!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20um%20atendimento." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="w-full md:w-auto inline-flex items-center justify-center gap-2.5 bg-gold-400 hover:bg-gold-500 text-forest-950 font-bold px-8 py-4 rounded-xl text-base transition-all shrink-0">
+          <span>Iniciar Conversa</span>
+          <i data-lucide="external-link" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-forest-950 border-t gold-border py-8 text-center">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-center gap-2 text-gold-400 text-xs uppercase tracking-[0.22em] font-medium mb-2">
+        <i data-lucide="paw-print" class="w-4 h-4"></i>
+        <span>Prevenção começa com vacinação</span>
+      </div>
+      <p class="text-slate-400 text-xs">
+        Dr. Neemias Freire • Médico-Veterinário • CRMV/CE - 5585 • Maranguape - CE
+      </p>
+    </div>
+  </footer>
+
+  <!-- Inicialização dos ícones -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
